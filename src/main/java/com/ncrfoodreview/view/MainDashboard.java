@@ -17,18 +17,21 @@ public class MainDashboard extends JFrame {
         JButton btnManageDishes = new JButton("Manage Dishes");
         JButton btnBookmarkRestaurant = new JButton("Bookmark a Restaurant");
         JButton btnReviews = new JButton("Manage Reviews");
+        JButton btnWebsiteTrafficReport = new JButton("Website Traffic Report");
         JButton btnExit = new JButton("Exit");
 
         btnManageRestaurants.addActionListener(e -> new ManageRestaurantWindow().setVisible(true));
         btnManageDishes.addActionListener(e -> new DishWindow().setVisible(true));
         btnBookmarkRestaurant.addActionListener(e -> new BookmarkWindow().setVisible(true));
         btnReviews.addActionListener(e -> new ReviewWindow().setVisible(true));
+        btnWebsiteTrafficReport.addActionListener(e -> new ReportWindow().setVisible(true));
         btnExit.addActionListener(e -> System.exit(0));
 
         panel.add(btnManageRestaurants);
         panel.add(btnManageDishes);
         panel.add(btnBookmarkRestaurant);
         panel.add(btnReviews);
+        panel.add(btnWebsiteTrafficReport);
         panel.add(btnExit);
 
         add(panel);
